@@ -1,3 +1,7 @@
+#Literally "many forms"—the ability for functions, operators, or objects 
+# to take multiple forms or behave differently based on context, parameters, 
+# or actual runtime type
+
 class Animal:
     def speak(self):
         print("Animal makes sound")
